@@ -4,13 +4,23 @@ Oskars portfoliosida med små verktyg som gör vardagen smidigare. Projekten gå
 
 ## Filer
 
-- **`index.html`** – hela hemsidan i en fil: HTML, CSS och JavaScript, inklusive en demo av Adressboken. Öppna den i webbläsaren, det behövs ingen server. Typsnitten (DM Sans och Titan One) hämtas från Google Fonts.
-- **`Tidigare versioner/`** – sparade steg på vägen, i ordning från den första orange versionen till den senaste med glasmeny och spotlight.
-- **`Designskiss/`** – den första skissen, gjord i Claudes designverktyg. Filerna är i verktygets eget format och visas inte som en vanlig sida i webbläsaren.
+```
+index.html                  sidans innehåll (HTML)
+css/style.css               all design (CSS)
+js/tema.js                  väljer ljust eller mörkt läge innan sidan ritas
+js/app.js                   projektlistan, projektvyn, menyn, övergångar, ljust/mörkt läge
+js/adressboken-demo.js      den klickbara demon av Adressboken (påhittad data)
+Tidigare versioner/         sparade steg på vägen, varje version i en enda fil
+Designskiss/                första skissen, i Claudes designverktygs format
+```
+
+Öppna `index.html` i webbläsaren, det behövs ingen server. Typsnitten (DM Sans och Titan One) hämtas från Google Fonts.
+
+Själva Adressboken-appen (HTA) finns i repot [eggoprog](https://github.com/oggebre/eggoprog).
 
 ## Lägga till ett projekt
 
-Sök efter `const PROJECTS` i `index.html`. Varje projekt är ett block med id, titel, kategori, år, beskrivning, funktioner, betyg och taggar. `live: true` ger grön prick ("går att prova live"), utan den blir pricken röd.
+Sök efter `const PROJECTS` i `js/app.js`. Varje projekt är ett block med id, titel, kategori, år, beskrivning, funktioner, betyg och taggar. `live: true` ger grön prick ("går att prova live"), utan den blir pricken röd.
 
 ## Data
 
