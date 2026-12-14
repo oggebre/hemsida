@@ -10,8 +10,6 @@ css/style.css               all design (CSS)
 js/tema.js                  väljer ljust eller mörkt läge innan sidan ritas
 js/app.js                   projektlistan, projektvyn, menyn, övergångar, ljust/mörkt läge
 js/adressboken-demo.js      den klickbara demon av Adressboken (påhittad data)
-Tidigare versioner/         sparade steg på vägen, varje version i en enda fil
-Designskiss/                första skissen, i Claudes designverktygs format
 ```
 
 Öppna `index.html` i webbläsaren, det behövs ingen server. Typsnitten (DM Sans och Titan One) hämtas från Google Fonts.
