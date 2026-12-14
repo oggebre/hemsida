@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Oskar – projekt</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF;color:#121212;font-family:Inter,system-ui,sans-serif}
+a{color:#121212}a:hover{color:#D9381E}
+.card{transition:transform .2s ease}.card:hover{transform:translateY(-4px)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:700px){.hero{flex-direction:column}.nav-links{gap:16px!important}}
+.blur{filter:blur(5px);user-select:none}
+.mono{font-family:Consolas,'Cascadia Mono',ui-monospace,monospace}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #121212">
+
+<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px max(5vw, 20px); border-bottom: 1px solid #E6E4DF">
+<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; text-decoration: none; display: flex; align-items: center; gap: 10px">
+<span style="width: 34px; height: 34px; border-radius: 50%; background: {{accent}}; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 17px">O</span>
+Oskar
+</a>
+<nav class="nav-links" style="display: flex; flex-wrap: wrap; gap: 32px; font-size: 16px; font-weight: 500">
+<a href="#projekt" style="text-decoration: none; padding: 10px 0">Projekt</a>
+<a href="#om" style="text-decoration: none; padding: 10px 0">Om mig</a>
+<a href="#kontakt" style="text-decoration: none; padding: 10px 0">Kontakt</a>
+</nav>
+</header>
+
+<section id="top" class="hero" style="display: flex; gap: 48px; align-items: center; padding: 72px max(5vw, 20px) 80px; max-width: 1240px; margin: 0 auto; box-sizing: content-box">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 24px">
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance">Hej, jag är Oskar. Det här är saker jag har byggt.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #4A4A48; max-width: 34em">En samling av mina projekt – stora som små, färdiga och pågående. Skriv här en mening om vad du gör och vad du gillar att skapa.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#projekt" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: #121212; color: #FFFFFF; text-decoration: none; font-weight: 600">Se projekten</a>
+<a href="#kontakt" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1.5px solid #121212; text-decoration: none; font-weight: 600">Hör av dig</a>
+</div>
+</div>
+<div style="flex: 1 1 420px; width: 100%">
+<svg viewBox="0 0 480 400" role="img" aria-label="Collage av projektkort" style="width: 100%; height: auto; display: block">
+<rect x="40" y="50" width="250" height="300" rx="20" fill="#F1EFEA"></rect>
+<rect x="60" y="70" width="210" height="150" rx="12" fill="#1F3FD1"></rect>
+<circle cx="130" cy="145" r="40" fill="#FFFFFF" opacity="0.9"></circle>
+<rect x="60" y="240" width="150" height="14" rx="7" fill="#121212"></rect>
+<rect x="60" y="266" width="200" height="10" rx="5" fill="#BDBAB2"></rect>
+<rect x="60" y="284" width="170" height="10" rx="5" fill="#BDBAB2"></rect>
+<rect x="210" y="20" width="230" height="200" rx="20" fill="{{accent}}"></rect>
+<path d="M240 180 L300 110 L340 150 L380 90 L420 180 Z" fill="#121212" opacity="0.85"></path>
+<circle cx="395" cy="60" r="18" fill="#FFFFFF"></circle>
+<rect x="250" y="240" width="210" height="140" rx="20" fill="#121212"></rect>
+<rect x="274" y="266" width="60" height="10" rx="5" fill="{{accent}}"></rect>
+<rect x="274" y="288" width="150" height="10" rx="5" fill="#5A5A58"></rect>
+<rect x="274" y="306" width="120" height="10" rx="5" fill="#5A5A58"></rect>
+<rect x="274" y="334" width="90" height="26" rx="13" fill="#FFFFFF"></rect>
+</svg>
+</div>
+</section>
+
+<section id="adressboken" style="background: #121212; color: #FFFFFF; padding: 80px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; color: #FEDD00; font-weight: 600">Utvalt projekt</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 4.5vw, 56px); line-height: 1.02">Adressboken</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #CFCFCB; max-width: 32em">Ett internt verktyg för Windows som håller ordning på hundratals adresser – vilka datorer och skrivare som finns var. Allt sparas i en CSV-fil som andra program också kan läsa.</p>
+<ul style="margin: 0; padding: 0 0 0 20px; font-size: 16px; line-height: 1.8; color: #CFCFCB">
+<li>Sök direkt på adress, dator eller skrivare</li>
+<li>Filtrera på zon med ett klick</li>
+<li>Lägg till, ändra och ta bort poster i en sidopanel</li>
+<li>Automatisk backup vid varje ändring</li>
+<li>Ljust och mörkt läge</li>
+</ul>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="mono" style="padding: 6px 12px; border-radius: 999px; background: #2A2A2D; font-size: 13px">HTA</span>
+<span class="mono" style="padding: 6px 12px; border-radius: 999px; background: #2A2A2D; font-size: 13px">HTML/CSS</span>
+<span class="mono" style="padding: 6px 12px; border-radius: 999px; background: #2A2A2D; font-size: 13px">JavaScript</span>
+<span class="mono" style="padding: 6px 12px; border-radius: 999px; background: #2A2A2D; font-size: 13px">CSV</span>
+</div>
+</div>
+<div style="flex: 1.4 1 520px; min-width: 0; background: #FFFFFF; color: #171717; border-radius: 16px; overflow: hidden; font-family: 'Segoe UI', Inter, Arial, sans-serif; font-size: 14px; box-shadow: 0 24px 60px rgba(0,0,0,.45)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 56px; padding: 0 20px; border-bottom: 1px solid rgba(23,23,23,.08)">
+<strong style="font-size: 15px">Adressboken</strong>
+<div style="display: flex; align-items: center; gap: 12px"><span style="font-size: 13px; color: #737373">48 adresser</span><span style="height: 34px; padding: 0 14px; border-radius: 10px; background: #FEDD00; font-weight: 600; font-size: 13px; display: inline-flex; align-items: center">+ Ny adress</span></div>
+</div>
+<div style="padding: 16px 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="height: 40px; border: 1px solid #D4D4D8; border-radius: 10px; display: flex; align-items: center; gap: 10px; padding: 0 14px; color: #737373">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>Sök adress, dator eller skrivare</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px">
+<span style="padding: 4px 12px; border-radius: 999px; background: #171717; color: #FFFFFF">Alla</span>
+<sc-for list="{{zones}}" as="z" hint-placeholder-count="8"><span style="padding: 4px 12px; border-radius: 999px; color: #525252; background: #F4F4F5">{{z}}</span></sc-for>
+</div>
+</div>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 560px; border-collapse: collapse">
+<thead><tr style="font-size: 12px; color: #737373; text-align: left"><th style="font-weight: 400; padding: 10px 20px; border-bottom: 1px solid rgba(23,23,23,.08)">Zon</th><th style="font-weight: 400; padding: 10px 8px; border-bottom: 1px solid rgba(23,23,23,.08)">Adress</th><th style="font-weight: 400; padding: 10px 8px; border-bottom: 1px solid rgba(23,23,23,.08)">Verksamhet</th><th style="font-weight: 400; padding: 10px 20px 10px 8px; border-bottom: 1px solid rgba(23,23,23,.08)">Skrivare</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="6">
+<tr>
+<td class="mono" style="padding: 12px 20px; border-bottom: 1px solid rgba(23,23,23,.06); font-size: 12px; font-weight: 600">{{r.z}}</td>
+<td style="padding: 12px 8px; border-bottom: 1px solid rgba(23,23,23,.06); font-weight: 600"><span class="blur" aria-hidden="true">{{r.a}}</span></td>
+<td style="padding: 12px 8px; border-bottom: 1px solid rgba(23,23,23,.06); color: #525252"><span class="blur" aria-hidden="true">{{r.v}}</span></td>
+<td class="mono" style="padding: 12px 20px 12px 8px; border-bottom: 1px solid rgba(23,23,23,.06); font-size: 12px"><span class="blur" aria-hidden="true">{{r.s}}</span></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<p style="margin: 0; padding: 12px 20px; font-size: 12px; color: #737373">Adresserna är dolda av integritetsskäl.</p>
+</div>
+</div>
+</section>
+
+<section id="projekt" style="background: #F1EFEA; padding: 80px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.05">Projekt</h2>
+<p style="margin: 0; font-size: 14px; color: #5A5A58">Exempelkort – byt namn, text och bild mot dina egna.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px">
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div style="width: 100%; aspect-ratio: 16 / 10; background: #171717; display: flex; align-items: center; justify-content: center">
+<div style="width: 72%; background: #FFFFFF; border-radius: 10px; padding: 12px; display: flex; flex-direction: column; gap: 8px" aria-hidden="true">
+<div style="display: flex; justify-content: space-between"><span style="width: 40%; height: 8px; border-radius: 4px; background: #171717"></span><span style="width: 22%; height: 12px; border-radius: 4px; background: #FEDD00"></span></div>
+<span style="height: 14px; border-radius: 5px; border: 1px solid #D4D4D8"></span>
+<span class="blur" style="height: 8px; border-radius: 4px; background: #A1A1A6; filter: blur(2px)"></span>
+<span class="blur" style="height: 8px; border-radius: 4px; background: #A1A1A6; filter: blur(2px); width: 80%"></span>
+<span class="blur" style="height: 8px; border-radius: 4px; background: #A1A1A6; filter: blur(2px); width: 90%"></span>
+</div>
+</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Verktyg</span><span>2026</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Adressboken</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Sökbart register över hundratals adresser med datorer och skrivare, byggt som en Windows-app.</p>
+<a href="#adressboken" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: {{accent}}; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">Projektbild</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Design</span><span>2026</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projekt två</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Beskriv kort vad projektet är, vad du gjorde och vad du lärde dig.</p>
+<a href="#" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #121212; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">Projektbild</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Kod</span><span>2025</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projekt tre</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Beskriv kort vad projektet är, vad du gjorde och vad du lärde dig.</p>
+<a href="#" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #F2B33D; color: #121212; display: flex; align-items: center; justify-content: center; font-size: 14px">Projektbild</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Foto</span><span>2025</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projekt fyra</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Beskriv kort vad projektet är, vad du gjorde och vad du lärde dig.</p>
+<a href="#" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #2F8F6B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">Projektbild</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Hobby</span><span>2024</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projekt fem</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Beskriv kort vad projektet är, vad du gjorde och vad du lärde dig.</p>
+<a href="#" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+<article class="card" style="background: #FFFFFF; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column">
+<div data-picture-slot style="width: 100%; aspect-ratio: 16 / 10; background: #8A4FD0; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">Projektbild</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 14px; color: #5A5A58"><span>Övrigt</span><span>2024</span></div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px">Projekt sex</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A4A48">Beskriv kort vad projektet är, vad du gjorde och vad du lärde dig.</p>
+<a href="#" style="font-weight: 600; margin-top: 6px; padding: 10px 0">Läs mer →</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="om" style="padding: 80px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div data-picture-slot style="flex: 0 1 320px; width: 320px; max-width: 100%; aspect-ratio: 1 / 1; border-radius: 50%; background: #F1EFEA; color: #5A5A58; display: flex; align-items: center; justify-content: center; font-size: 14px">Porträtt</div>
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(32px, 4vw, 48px); line-height: 1.05">Om mig</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #4A4A48; max-width: 36em">Berätta här vem du är, var du bor och vad som driver dig. Två–tre meningar räcker gott – till exempel vad du studerar eller jobbar med och vilka verktyg du helst använder.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 8px 14px; border-radius: 999px; background: #F1EFEA; font-size: 14px">Färdighet ett</span>
+<span style="padding: 8px 14px; border-radius: 999px; background: #F1EFEA; font-size: 14px">Färdighet två</span>
+<span style="padding: 8px 14px; border-radius: 999px; background: #F1EFEA; font-size: 14px">Färdighet tre</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="kontakt" style="background: #121212; color: #FFFFFF; padding: 88px max(5vw, 20px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 5vw, 64px); line-height: 1.05; text-wrap: balance">Har du en idé? Hör av dig.</h2>
+<p style="margin: 0; font-size: 22px"><a href="mailto:din@epost.se" style="color: #FFFFFF; text-decoration-color: {{accent}}; text-underline-offset: 6px">din@epost.se</a></p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 16px">
+<a href="#" style="color: #FFFFFF; padding: 10px 0">GitHub</a>
+<a href="#" style="color: #FFFFFF; padding: 10px 0">LinkedIn</a>
+<a href="#" style="color: #FFFFFF; padding: 10px 0">Instagram</a>
+</div>
+<p style="margin: 40px 0 0; font-size: 14px; color: #A8A8A4">© 2026 Oskar</p>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#D9381E","options":["#D9381E","#1F3FD1","#2F8F6B","#F2B33D"]},"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accent: this.props.accent ?? '#D9381E',
+      zones: ['ZA', 'ZB', 'ZC', 'ZD', 'ZE', 'ZF', 'ZG', 'ZH'],
+      rows: [
+        { z: 'ZA', a: 'Exempelgatan 12 B', v: 'Solrosens förskola', s: 'XXX0000 (XX0000)' },
+        { z: 'ZA', a: 'Påhittvägen 4', v: 'Ekbackens skola', s: 'XXX0000, XXX0000' },
+        { z: 'ZB', a: 'Testallén 27', v: 'Kulturhuset Norr', s: 'XXX0000 (XX0000)' },
+        { z: 'ZC', a: 'Platsgatan 8 C', v: 'Äldreboendet Linden', s: 'XXX0000' },
+        { z: 'ZD', a: 'Lånegränd 31', v: 'Stadsbiblioteket filial', s: 'XXX0000, XXX0000' },
+        { z: 'ZE', a: 'Provstigen 5', v: 'Fritidsgården Väst', s: 'XXX0000 (XX0000)' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
